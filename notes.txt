@@ -1,0 +1,37 @@
+Okay, here are structured notes based on the provided transcript and OCR text. Note that the transcript is fragmented and likely contains misinterpretations by the speech-to-text software. The OCR is also imperfect. I will do my best to interpret and make sense of the presented information.
+
+**1. High-Level Summary:**
+
+The lecture segment appears to be a tutorial on a trick or method to calculate the area of a triangle, likely using coordinate geometry.  The speaker uses some numerical coordinates (likely vertices of a triangle) and performs calculations.  The method involves a combination of addition, subtraction, and division.  A "chart" concept is present, likely referring to a matrix or diagram used in a calculation. There is a high emphasis on the numerical operations and patience is encouraged to arrive at the correct answer.
+
+
+
+**2. Detailed Bullet Points:**
+
+*   **Topic:** Finding the area of a triangle.
+*   **Keywords:** Kisit triangle, area, karna (likely means "step"), V.D.R.K.O.N. (unclear abbreviation), Finite Material, Masjong
+*   **Coordinates mentioned:**
+    *   (-5, -1)
+    *   (-5, 5)
+    *   (6, 2) - Possibly (6,4) (0,5) (86,4) / (os) through OCR Errors
+*   **Operation:** Crossing two "charts" ( likely matrices) with 5, 5 and then "-3, -3, -3, -3".
+*   **Steps:**
+    *   Involves *subtraction* followed by *addition* ("Phrisya plus").
+    *   Includes multiplication or operation (based on screen text) of the coordinates.
+    *   Subtracting -6
+    *   Includes an operation "divided by 2" at the end. This result yields the answer.
+*   **General:**
+    *   The process is repetitive and requires patience.
+    *   There are different such types of "sharkion" (likely a misinterpretation of the word.)
+    *   The speaker uses examples, but due to audio quality, it's hard to understand.
+    * Video wants viewers to Like, Comment, and Subscribe.
+
+**3. Formulas/Definitions (Based on OCR & Interpretation):**
+
+*   **Area of Triangle (General Formula - Implied):**  The lecture appears to be based on a coordinate geometry method for finding the area, so the formula is likely related to determinants or using vectors. This is not explicitly stated, but it's the likely underlying principle. A determinant-based formula is plausible.
+*   **OCR Text Formulas**: These are likely operations done in the video:
+ *   **(os)**
+*   **(8G,4) CG,2)**
+*   **-5 9 8**
+
+*It is important to note that the transcript and OCR contain many inconsistencies and unclear phrases. The structured notes are based on my best interpretation.* *If you provide actual formulas done on screen, I can update this answer.*

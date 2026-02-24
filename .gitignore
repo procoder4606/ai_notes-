@@ -1,0 +1,24 @@
+# --- Secrets & Config ---
+.env
+
+# --- Python Junk ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# --- Tesseract/OCR Temp Data ---
+# If you ever save debug frames to a folder
+debug_frames/
+
+# --- Project Outputs ---
+*.mp4
+*.pdf
+keyframes/
+
+# --- IDE Settings ---
+.vscode/
+.idea/

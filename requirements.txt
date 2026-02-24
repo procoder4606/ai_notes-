@@ -1,0 +1,8 @@
+yt-dlp
+openai-whisper
+opencv-python
+pytesseract
+pillow
+requests
+google-generativeai
+gatherUsageStatstreamlit>=1.28.0
